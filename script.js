@@ -119,3 +119,15 @@ document.getElementById('download').onclick = () =>
 // Build 16: Export all notes as JSON
 document.getElementById('exportAll').onclick = () =>
   downloadFile('localpad-backup.json', JSON.stringify(notes, null, 2), 'application/json');
+
+// Build 17: Import notes from JSON
+const importFile = document.getElementById('importFile');
+document.getElementById('importBtn').onclick = () => importFile.click();
+importFile.onchange = async () => {
+  try {
+    const data = JSON.parse(await importFile.files[0].text());
+    if (!Array.isArray(data)) throw new Error('bad file');
+    notes = data.concat(notes); save(); openNote(notes[0]);
+  } catch { alert('This is not a valid LocalPad backup file.'); }
+  importFile.value = '';
+};

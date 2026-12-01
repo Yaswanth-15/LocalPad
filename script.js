@@ -38,9 +38,9 @@ const list = document.getElementById('list');
 function renderList() {
   list.innerHTML = '';
   const q = document.getElementById('search').value.toLowerCase();
-  notes.filter(n => (n.title + n.body).toLowerCase().includes(q)).forEach(n => {
+  [...notes].sort((a, b) => !!b.pinned - !!a.pinned).filter(n => (n.title + n.body).toLowerCase().includes(q)).forEach(n => {
     const li = document.createElement('li');
-    li.textContent = n.title || 'Untitled';
+    li.textContent = (n.pinned ? '\u2605 ' : '') + (n.title || 'Untitled');
     if (n === current) li.className = 'active';
     li.onclick = () => openNote(n);
     list.appendChild(li);
@@ -138,3 +138,6 @@ document.addEventListener('keydown', e => {
   if (e.altKey && k === 'n') { e.preventDefault(); document.getElementById('newNote').click(); }
   if ((e.ctrlKey || e.metaKey) && k === 's') { e.preventDefault(); document.getElementById('download').click(); }
 });
+
+// Build 19: Pin notes to the top
+document.getElementById('pin').onclick = () => { current.pinned = !current.pinned; save(); renderList(); };

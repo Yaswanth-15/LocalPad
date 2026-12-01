@@ -141,3 +141,14 @@ document.addEventListener('keydown', e => {
 
 // Build 19: Pin notes to the top
 document.getElementById('pin').onclick = () => { current.pinned = !current.pinned; save(); renderList(); };
+
+// Build 20: Font size controls
+let fs = +localStorage.getItem('localpad.fs') || 14;
+function setFont(d) {
+  fs = Math.min(28, Math.max(10, fs + d));
+  pad.style.fontSize = fs + 'px';
+  localStorage.setItem('localpad.fs', fs);
+}
+document.getElementById('fontUp').onclick = () => setFont(2);
+document.getElementById('fontDown').onclick = () => setFont(-2);
+setFont(0);

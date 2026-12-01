@@ -152,3 +152,12 @@ function setFont(d) {
 document.getElementById('fontUp').onclick = () => setFont(2);
 document.getElementById('fontDown').onclick = () => setFont(-2);
 setFont(0);
+
+// Build 21: Last edited time
+const edited = document.getElementById('edited');
+function showEdited() {
+  edited.textContent = current.updated ? 'Edited ' + new Date(current.updated).toLocaleTimeString() : '';
+}
+pad.addEventListener('input', () => { current.updated = Date.now(); save(); showEdited(); });
+pad.addEventListener('noteload', showEdited);
+showEdited();

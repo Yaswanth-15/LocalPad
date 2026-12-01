@@ -131,3 +131,10 @@ importFile.onchange = async () => {
   } catch { alert('This is not a valid LocalPad backup file.'); }
   importFile.value = '';
 };
+
+// Build 18: Keyboard shortcuts
+document.addEventListener('keydown', e => {
+  const k = e.key.toLowerCase();
+  if (e.altKey && k === 'n') { e.preventDefault(); document.getElementById('newNote').click(); }
+  if ((e.ctrlKey || e.metaKey) && k === 's') { e.preventDefault(); document.getElementById('download').click(); }
+});

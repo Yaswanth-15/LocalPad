@@ -161,3 +161,13 @@ function showEdited() {
 pad.addEventListener('input', () => { current.updated = Date.now(); save(); showEdited(); });
 pad.addEventListener('noteload', showEdited);
 showEdited();
+
+// Build 22: Online and offline badge
+const net = document.getElementById('net');
+function updateNet() {
+  net.textContent = navigator.onLine ? 'Online (works offline too)' : 'Offline';
+  net.className = navigator.onLine ? 'ok' : 'off';
+}
+addEventListener('online', updateNet);
+addEventListener('offline', updateNet);
+updateNet();

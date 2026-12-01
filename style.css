@@ -36,3 +36,7 @@ body[data-theme=dark]{--bg:#0f1419;--fg:#e6edf3;--card:#1a212b;--line:#2d3744;--
 body[data-theme=dark] #list li.active{color:#0f1419}
 
 #search{width:100%}
+
+#net{font-size:.8rem}
+#net.ok{color:#1a7f37}
+#net.off{color:#b42318}

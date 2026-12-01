@@ -4,7 +4,7 @@ A local-first developer scratchpad. Open source, no account, no server. Your not
 
 Built with plain HTML, CSS, and JavaScript. No frameworks, no build step.
 
-> Current build: Feature 17 of 22
+> Current build: Feature 18 of 22
 
 ## Features
 
@@ -32,6 +32,7 @@ Built with plain HTML, CSS, and JavaScript. No frameworks, no build step.
 - Landing page with project overview and a live try-it editor, responsive layout
 - Dark and light theme toggle
 - Theme choice is remembered between visits
+- Keyboard shortcuts: `Alt+N` for a new note, `Ctrl+S` to download the current note
 
 ## Getting started
 

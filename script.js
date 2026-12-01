@@ -115,3 +115,7 @@ function downloadFile(name, text, type) {
 }
 document.getElementById('download').onclick = () =>
   downloadFile((current.title || 'note') + '.' + (EXT[current.lang] || 'txt'), pad.value, 'text/plain');
+
+// Build 16: Export all notes as JSON
+document.getElementById('exportAll').onclick = () =>
+  downloadFile('localpad-backup.json', JSON.stringify(notes, null, 2), 'application/json');

@@ -4,7 +4,7 @@ A local-first developer scratchpad. Open source, no account, no server. Your not
 
 Built with plain HTML, CSS, and JavaScript. No frameworks, no build step.
 
-> Current build: Feature 15 of 22
+> Current build: Feature 16 of 22
 
 ## Features
 
@@ -25,6 +25,7 @@ Built with plain HTML, CSS, and JavaScript. No frameworks, no build step.
 ### Import, export, and sharing
 - Copy a note to the clipboard in one click
 - Download a note as a file, with the right extension for its language
+- Export all notes as a JSON backup
 
 ### Interface
 - Landing page with project overview and a live try-it editor, responsive layout
@@ -51,7 +52,7 @@ LocalPad/
 
 ## Privacy
 
-Everything is stored in your browser's localStorage. LocalPad makes no network requests and has no analytics. Clearing your browser data removes your notes.
+Everything is stored in your browser's localStorage. LocalPad makes no network requests and has no analytics. Clearing your browser data removes your notes, so use **Export all** to keep a backup.
 
 ## Contributing
 

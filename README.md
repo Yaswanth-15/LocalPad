@@ -4,7 +4,7 @@ A local-first developer scratchpad. Open source, no account, no server. Your not
 
 Built with plain HTML, CSS, and JavaScript. No frameworks, no build step.
 
-> Current build: Feature 22 of 22
+> Current build: Feature 23 of 28
 
 ## Features
 
@@ -21,6 +21,7 @@ Built with plain HTML, CSS, and JavaScript. No frameworks, no build step.
 - Click a note to switch to it
 - Delete notes with a confirmation prompt
 - Editable note title
+- Duplicate a note into an editable copy
 - Search notes by title or content
 - Language selector per note (Plain text, JavaScript, Python, SQL, JSON, Shell, HTML)
 - Pin notes to the top of the list

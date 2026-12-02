@@ -171,3 +171,16 @@ function updateNet() {
 addEventListener('online', updateNet);
 addEventListener('offline', updateNet);
 updateNet();
+
+// Build 23: Duplicate note
+document.getElementById('dupNote').onclick = () => {
+  const copy = {
+    id: Date.now(),
+    title: (current.title || 'Untitled') + ' copy',
+    body: current.body,
+    lang: current.lang || 'text',
+    updated: Date.now()
+  };
+  notes.splice(notes.indexOf(current) + 1, 0, copy);
+  save(); openNote(copy);
+};

@@ -32,3 +32,9 @@ Feel free to fork this repo, build whatever features you like, and open a Pull R
 - **LocalPad-Feature-20:** Font size controls
 - **LocalPad-Feature-21:** Last edited time
 - **LocalPad-Feature-22:** Online and offline badge
+- **LocalPad-Feature-23:** Duplicate note
+- **LocalPad-Feature-24:** Sort notes (manual, last edited, title, newest)
+- **LocalPad-Feature-25:** Focus mode
+- **LocalPad-Feature-26:** Cursor position (line and column)
+- **LocalPad-Feature-27:** Auto-indent on Enter
+- **LocalPad-Feature-28:** Toggle line comment (Ctrl+/)
